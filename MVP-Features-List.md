@@ -26,6 +26,7 @@
 ***
 ## Social Following Creators
 * Users should be able to see all users they follow and how many  users follow them ( user home page)
+* users feed should be personalized with users they follow
 * Users should be able to follow new users
 * Users should be able to unfollow current users 
 
