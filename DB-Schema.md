@@ -1,9 +1,6 @@
 #  Database Schema
 
-![alt](url)
 ![IMG_2904](https://github.com/user-attachments/assets/e3cb13bb-12b5-40bd-a617-529620e4b3c5)
-
-
 
 ---
 
