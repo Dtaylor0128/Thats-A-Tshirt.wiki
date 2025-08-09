@@ -185,15 +185,19 @@
 | id            | INT         | Primary key, auto             |
 | follower_id   | INT         | Foreign key users(id) , indexed               |
 | following_id  | INT         | Foreign key users(id), indexed           |
+| follow_tag    | VARCHAR     | required, reason for follow( selected predefined list)|
+| follow_comment| TEXT        | optional ( short written note why you follow, 100chars)|
 | created_at    | TIMESTAMP   | when follow was created                             |
-
+| updated_at    | TIMESTAMP   | When follow was last updated                          |
 
 ### Column Descriptions
 
 - **id**: Unique identifier for each follow Auto-increments.
 - **followers_id**: Foreign key linking to a user.
 - **following_id**: Foreign key linking to a user.
+- **follow_tag**: One of a set list of reasons for following (e.g. ‘Friend’, ‘Inspiration’, ‘Collaborator
 - **created_at**: Timestamp when the follow was created.
+- **updated_at**: Timestamp of the follow last update.
 
 ### Unique Constraints
 - ** one follow per pair following_id, followers_id 
