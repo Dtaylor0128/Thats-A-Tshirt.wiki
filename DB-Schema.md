@@ -209,7 +209,7 @@
 - **follow belongs to User**  
   Each follow is created by one user. following_id ( the followed)
 ---
-###Indexes/Constraints
+### Indexes/Constraints
  - All foreign keys are indexed.
  - All `id` columns are primary keys, auto-incremented.
  - All `user_id/post_id/design_id/follower_id/following_id` foreign keys reference their parent table.
