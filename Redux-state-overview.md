@@ -122,4 +122,47 @@ Here is an example of how the Redux state will be structured. The state will rem
     // ...active modal/page section
   }
 }
+```
+--- 
+## Explanation by Section
+1. Session
+ - The currently-logged-in user and their data.
+ - Used for checking auth, conditional rendering, and tracking "my" actions across the app.
+
+2. users
+ - byId: Dictionary of all loaded users, by their IDs (for profiles, feed, followers, etc.)
+ - allIds: Array of all loaded user IDs.
+ - Normalization allows fast lookups and avoids duplication if users appear in many places (e.g. feed, comments list, followers panel).
+
+3. Designs
+ - byId / allIds: All t-shirt designs (the actual SVG/JSON shirt/canvas, not just the post).
+ - Keeps shirt artwork separate, making it reuseable (same design, several posts) and flexible for future item (hoodie, mug) additions.
+
+4. Posts
+ - byId / allIds: The main feed objects; each links a user, a design, and acts as the "poster" for likes/comments.
+ - Posts connect users, designs, captions, likes, comments, and feed ordering.
+
+5. Comments
+ - byId / allIds: All comments on posts (so you can instantly look up or update/delete any).
+ - Normalize comments to allow fast in-place update/delete, and to avoid duplicate nested storage.
+
+6. Likes
+ - byId / allIds: All likes, each linking a user and a post.
+ - Enables showing who liked what, preventing multiple likes by the same user, and for possible analytics/notifications.
+
+7. Follows
+ - byId / allIds: Each “follow” relationship, including the follow_tag and follow_comment.
+ - Full CRUD for follows lets you fetch and edit reasons/comments, list followers/following, and implement social features/filters easily.
+
+8. Ui
+ - Any app-wide UI or modal state (loading spinners, toast notifications, "edit" modal open, etc).
+ - This keeps the display state (e.g., modals, error banners) separated from your CRUD data, making your logic cleaner and preventing UI bugs.
+
+## Working With Normalized Redux State
+Why normalize?
+ - Fast lookup (state.posts.byId), easy to update/delete without scanning arrays.
+ - Consistent CRUD—update an entity in one spot and it’s live everywhere.
+
+How do I select data?
+ - Use selectors to combine/join entities (e.g., select a post, then enrich with user and design data by their IDs).
 
