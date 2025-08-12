@@ -39,7 +39,7 @@
 - As a logged-in user, I want to view my “following” and “followers” list so I can keep track of connections.
 
 ## Personalized Feed
--As a logged-in user, I want to see a feed of designs only from users I follow so I can focus on what matters to me.
+- As a logged-in user, I want to see a feed of designs only from users I follow so I can focus on what matters to me.
 
 ## Guest Limitations
 - As a visitor, I want to be able to view the global feed and post details without logging in so I can preview the site.
