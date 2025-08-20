@@ -7,7 +7,7 @@ logo
 
 <img width="865" height="798" alt="Screenshot 2025-08-19 201211" src="https://github.com/user-attachments/assets/4eba2a0b-9817-44a0-960a-2bbe90aebc15" />
 
-<img width="317" height="703" alt="Landing page wireframe" src="https://github.com/user-attachments/assets/ae5fcc72-32fa-4ad2-82ac-b562496ab8a6" />
+<img width="450" height="703" alt="Landing page wireframe" src="https://github.com/user-attachments/assets/ae5fcc72-32fa-4ad2-82ac-b562496ab8a6" />
 
 
 
